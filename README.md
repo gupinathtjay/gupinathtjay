@@ -9,7 +9,13 @@
   <a href="mailto:contact@gupinath.com"><img src="https://img.shields.io/badge/Email-contact%40gupinath.com-161b22?style=for-the-badge" alt="Email"></a>
 </p>
 
-I’m a Computer Science and Engineering student at Metropolitan University, Sylhet, working toward becoming a software engineer. I like building software around real problems: focus, school administration, commerce and entrepreneurship.
+### About me
+
+I'm Gupinath Talukdar Jay, a Computer Science and Engineering student at Metropolitan University, Sylhet, working toward becoming a software engineer. I'm also a competitive programmer and aspiring entrepreneur who enjoys building software around real problems: focus, school administration, commerce and entrepreneurship.
+
+**Research interests:** Artificial Intelligence and Software Architecture
+
+**Beyond code:** Geopolitics, diplomacy, international affairs, entrepreneurship and reading
 
 > **Build with purpose. Think beyond boundaries. Engineer solutions that matter.**
 
